@@ -4,13 +4,13 @@ The screen is good at showing direction. Paper gives a pencil a resistance that 
 
 There are **105** of them: 46 sheets for a single character, 13 sets of at most four characters, and 46 stroke-order cards. Each sheet is written in Polish, English and Spanish together, so one printout can sit beside a child who is moving between languages.
 
-![The sheet list: A a, B b, C c and the letters that follow](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/worksheets.png)
+![The sheet list: A a, B b, C c and the letters that follow](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/worksheets.png)
 
 ## What is on a sheet
 
 At the top there is a line for a name. Then the character, arrows and stroke numbers, and below that a row for tracing and room to try it alone. It is the same order as in the app: see the direction first, travel the shape, then try it without the prop.
 
-![A preview of the U u sheet, with Print and Download](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/worksheet-preview.png)
+![A preview of the U u sheet, with Print and Download](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/worksheet-preview.png)
 
 **Print** opens the system print dialog. **Download** saves the PDF wherever the parent points, through the ordinary file chooser. The app does not send the sheet to a server of its own.
 

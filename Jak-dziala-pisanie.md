@@ -20,7 +20,7 @@ Trzy tryby to nie trzy osobne gry. To jedna ścieżka, na której podpora stopni
 
 Łatwiejszy tryb nie jest „gorszym wynikiem”. Jest właściwym narzędziem na dany dzień. Trudniejszy tryb ma sens wtedy, gdy cień staje się już tylko dekoracją.
 
-![Litera p po cieniu, z numerem kreski](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-shadow.png)
+![Litera p po cieniu, z numerem kreski](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-shadow.png)
 
 ## Co aplikacja naprawdę sprawdza
 

@@ -2,7 +2,7 @@
 
 The shop is named like a place that sells things. It does not. It takes no money, there is nothing to buy in the app store inside the app, and nothing is locked behind a payment. The only currency is points earned by writing.
 
-![The shop: a carrot, a radish, broccoli and a pumpkin](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/shop-treasures.png)
+![The shop: a carrot, a radish, broccoli and a pumpkin](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/shop-treasures.png)
 
 The note above the shelf says it plainly: you pay here only with points earned while writing. If there are not enough points, the button shows how many are still missing and sends the child back to practice.
 
@@ -10,7 +10,7 @@ The note above the shelf says it plainly: you pay here only with points earned w
 
 Treasures are vegetables, fruit, bears, toys and grand treasures. The least expensive start around 30 points. Grand treasures begin with a telescope at 400 points and end with a dream tree at 12,000. There are twenty of them: a balloon, a penguin and a panda, and later a carousel, a piano, a planetarium and an astronaut.
 
-![Grand treasures: a flower, a cactus, a flower hat, a telescope and animals](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/grand-treasures.png)
+![Grand treasures: a flower, a cactus, a flower hat, a telescope and animals](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/grand-treasures.png)
 
 The shop holds 52 point treasures in all. Three of them, a flower in a pot, a cactus and a flower hat, appear only after the secret menu is found. How to find it is on the [For parents](For-parents) page. A child does not need them in order to practice as usual.
 
@@ -30,6 +30,6 @@ Colors are saved on this device, apart from the points. Resetting progress does 
 
 The frame below is a real screen in the middle of painting, not a finished illustration. It shows the tools: color, thickness and the hand used to move the page.
 
-![The coloring page while a picture is in progress](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/coloring.png)
+![The coloring page while a picture is in progress](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/coloring.png)
 
 [Practice](Practice) · [For parents](For-parents) · [Po polsku](Skarby)

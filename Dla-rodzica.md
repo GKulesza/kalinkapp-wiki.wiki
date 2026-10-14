@@ -2,7 +2,7 @@
 
 Ustawienia są schowane pod ikoną w prawym górnym rogu pracowni. Napis nad nimi brzmi: pomoc dopasowana do małej dłoni. Dziecko nie musi tu zaglądać, żeby ćwiczyć.
 
-![Język, kształt liter i dokładność pisania](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/parent-settings.png)
+![Język, kształt liter i dokładność pisania](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/parent-settings.png)
 
 ## Język
 

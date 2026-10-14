@@ -6,7 +6,7 @@ Kalinkapp jest aplikacją do ćwiczenia pisania dla dzieci, na iPhone'a, iPada i
 
 Nie ma tu konta, reklam ani płatności. Nic nie trzeba kupować, żeby ćwiczyć, drukować karty albo oglądać podpowiedź.
 
-![Ekran powitalny pracowni](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/home-workshop.png)
+![Ekran powitalny pracowni](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/home-workshop.png)
 
 ## Co jest w środku
 

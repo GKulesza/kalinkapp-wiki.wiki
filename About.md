@@ -6,7 +6,7 @@ Kalinkapp is a handwriting app for children, on iPhone, iPad and Mac. A child dr
 
 There is no account, no advertising and nothing to pay. Practice, printable sheets and the motion hint stay free.
 
-![The workshop home screen](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/home-workshop.png)
+![The workshop home screen](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/home-workshop.png)
 
 ## What is inside
 

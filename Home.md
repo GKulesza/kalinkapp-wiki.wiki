@@ -9,7 +9,7 @@ Kalinkapp is a quiet handwriting studio for children. On iPhone, iPad and Mac, a
 
 [Po polsku](O-aplikacji) · [In English](About) · [Galeria](Galeria) · [Gallery](Gallery)
 
-![Pracownia: cyfry i dzienna porcja ćwiczeń](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/home-workshop.png)
+![Pracownia: cyfry i dzienna porcja ćwiczeń](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/home-workshop.png)
 
 *Pracownia. Jedna kreska, mały sukces, nowy skarb na półce.*
 
@@ -17,9 +17,9 @@ Kalinkapp is a quiet handwriting studio for children. On iPhone, iPad and Mac, a
 
 | | |
 | --- | --- |
-| ![Ukończona cyfra 5](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/success-digit-5.png) | ![Litera po cieniu](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-shadow.png) |
+| ![Ukończona cyfra 5](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/success-digit-5.png) | ![Litera po cieniu](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-shadow.png) |
 | Udało się: cyfra ma gwiazdki, a punkty czekają na sklepik. | Po cieniu widać cały kształt i numer kolejnej kreski. |
-| ![Sklepik skarbów](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/shop-treasures.png) | ![Karta do druku](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/worksheet-preview.png) |
+| ![Sklepik skarbów](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/shop-treasures.png) | ![Karta do druku](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/worksheet-preview.png) |
 | W sklepiku płaci się tylko punktami z pisania. | Te same wzory można wydrukować jako kartę A4. |
 
 Więcej kadrów: [Galeria](Galeria) · [Gallery](Gallery).

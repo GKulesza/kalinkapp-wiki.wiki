@@ -2,7 +2,7 @@
 
 Settings sit behind the icon in the top corner of the workshop. The line above them says the help is fitted to a small hand. A child does not have to open this screen in order to practice.
 
-![Language, letter shape and how strict the tracing is](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/parent-settings.png)
+![Language, letter shape and how strict the tracing is](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/parent-settings.png)
 
 ## Language
 

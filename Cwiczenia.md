@@ -2,7 +2,7 @@
 
 Pracownia dzieli wzory na cztery półki: **Szlaczki**, **Cyfry**, **Duże litery** i **Małe litery**. W polskim zestawie jest ich 89. Po angielsku i hiszpańsku 71, bo odpadają znaki właściwe tylko polszczyźnie: ą, ć, ę, ł, ń, ó, ś, ź, ż i ich wielkie odpowiedniki.
 
-![Małe litery pisane, w tym polskie znaki](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/lowercase-letters.png)
+![Małe litery pisane, w tym polskie znaki](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/lowercase-letters.png)
 
 Na górze widać dzienną porcję, na przykład „3 z 5 ćwiczeń”. Pasek nie goni rekordu. Przypomina, że wystarczy mały kawałek.
 
@@ -10,15 +10,15 @@ Na górze widać dzienną porcję, na przykład „3 z 5 ćwiczeń”. Pasek nie
 
 Przy wzorze, na przykład przy małej literze *p*, dziecko wybiera rodzaj pomocy.
 
-![Po cieniu](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-shadow.png)
+![Po cieniu](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-shadow.png)
 
 **Po cieniu.** Szary kształt leży na liniach zeszytu. Zielony numer oznacza kreskę, którą trzeba narysować teraz, a strzałka pokazuje kierunek. To tryb na pierwsze spotkanie ze znakiem.
 
-![Po kropkach](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-dots.png)
+![Po kropkach](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-dots.png)
 
 **Po kropkach.** Zostaje ścieżka kropek. Między nimi trzeba poprowadzić linię samemu. Za udaną pracę w tym trybie nagrody dodatnie są o około 10% wyższe.
 
-![Od kropki startowej](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-start.png)
+![Od kropki startowej](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-start.png)
 
 **Od kropki.** Widać start i numery kolejnych kresek, bez pełnego kształtu. To próba pamięci. Udane nagrody są wtedy o około 80% wyższe. Kara za nieudaną próbę zostaje taka sama: minus 2 punkty, a saldo nie spada poniżej zera.
 
@@ -32,7 +32,7 @@ Udane narysowanie kreski daje zwykle od 8 do 12 punktów, a ukończenie całego 
 
 Po ukończeniu wzoru pojawia się ekran z gwiazdkami. Można iść do następnego znaku, napisać ten sam jeszcze raz albo wrócić do pracowni.
 
-![Cyfra 5 ukończona, dwie gwiazdki i 23 punkty](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/success-digit-5.png)
+![Cyfra 5 ukończona, dwie gwiazdki i 23 punkty](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/success-digit-5.png)
 
 Gwiazdki, od zera do trzech, zapisują najlepszy wynik tego wzoru w aktualnym języku i stylu liter. Słabsza późniejsza próba nie zabiera lepszej gwiazdki.
 

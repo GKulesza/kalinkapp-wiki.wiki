@@ -20,7 +20,7 @@ The three modes are not three separate games. They are one path on which the sup
 
 An easier mode is not a worse result. It is the right tool for that day. A harder mode makes sense once the gray shape has become decoration.
 
-![Lowercase p traced over its shadow, with a stroke number](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/trace-shadow.png)
+![Lowercase p traced over its shadow, with a stroke number](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-shadow.png)
 
 ## What the app actually checks
 

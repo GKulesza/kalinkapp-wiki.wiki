@@ -2,7 +2,7 @@
 
 Sklepik nazywa się tak, jakby coś sprzedawał. Nie sprzedaje. Nie przyjmuje pieniędzy, nie ma zakupów w sklepie z aplikacjami i nie ma odblokowań za opłatą. Jedyna waluta to punkty zdobyte pisaniem.
 
-![Sklepik: marchewka, rzodkiewka, brokuł i dynia](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/shop-treasures.png)
+![Sklepik: marchewka, rzodkiewka, brokuł i dynia](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/shop-treasures.png)
 
 Napis nad półką mówi wprost: tutaj płaci się tylko punktami zdobytymi podczas pisania. Jeśli punktów brakuje, przycisk pokazuje, ile jeszcze zostało, i odsyła z powrotem do ćwiczeń.
 
@@ -10,7 +10,7 @@ Napis nad półką mówi wprost: tutaj płaci się tylko punktami zdobytymi podc
 
 Skarby dzielą się na warzywa, owoce, misie, zabawki i wielkie skarby. Najtańsze zaczynają się od około 30 punktów. Wielkie skarby startują od teleskopu za 400 punktów i dochodzą do drzewka marzeń za 12 000. Jest ich dwadzieścia: od balonu, pingwina i pandy po karuzelę, fortepian, planetarium i astronautę.
 
-![Wielkie skarby: kwiatek, kaktus, czapeczka, teleskop i zwierzęta](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/grand-treasures.png)
+![Wielkie skarby: kwiatek, kaktus, czapeczka, teleskop i zwierzęta](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/grand-treasures.png)
 
 Razem w sklepiku jest 52 skarbów za punkty. Trzy z nich, kwiatek w doniczce, kaktus i czapeczka w kwiatki, pojawiają się dopiero po odkryciu sekretnego menu. Jak je znaleźć, jest opisane na stronie [Dla rodzica](Dla-rodzica). Nie trzeba ich szukać, żeby normalnie ćwiczyć.
 
@@ -30,6 +30,6 @@ Kolory zapisują się na tym urządzeniu, osobno od punktów. Wyzerowanie postę
 
 Kadr poniżej jest prawdziwym ekranem w trakcie malowania, nie gotową ilustracją. Widać na nim narzędzia: kolor, grubość i dłoń do przesuwania kartki.
 
-![Kolorowanka w trakcie rysowania](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/master/images/coloring.png)
+![Kolorowanka w trakcie rysowania](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/coloring.png)
 
 [Ćwiczenia](Cwiczenia) · [Dla rodzica](Dla-rodzica) · [English](Treasures)
