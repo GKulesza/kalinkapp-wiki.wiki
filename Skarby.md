@@ -4,7 +4,7 @@ Sklepik nazywa się tak, jakby coś sprzedawał. Nie sprzedaje. Nie przyjmuje pi
 
 ![Sklepik: marchewka, rzodkiewka, brokuł i dynia](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/shop-treasures.png)
 
-Napis nad półką mówi wprost: tutaj płaci się tylko punktami zdobytymi podczas pisania. Jeśli punktów brakuje, przycisk pokazuje, ile jeszcze zostało, i odsyła z powrotem do ćwiczeń.
+Napis nad półką mówi wprost, że wydaje się tu wyłącznie punkty zdobyte podczas pisania. To nie są pieniądze. Jeśli punktów brakuje, przycisk pokazuje, ile jeszcze zostało, i odsyła z powrotem do ćwiczeń.
 
 ## Co można postawić na półce
 
@@ -18,15 +18,15 @@ Osobno, bez punktów, czekają dwie nagrody za gwiazdki. Licznik przy półkach 
 
 ## Półki należą do dziecka
 
-Miejsc jest 60, ułożonych na piętnastu półeczkach. Kupiony skarb ląduje na pierwszym wolnym miejscu. Potem można go przesunąć albo zamienić z innym. Kolejność na półce nie zmienia ceny i nie zmienia rysunku w kolorowance.
+Miejsc jest 60, ułożonych na piętnastu półeczkach. Skarb ze sklepiku ląduje na pierwszym wolnym miejscu. Potem można go przesunąć albo zamienić z innym. Kolejność na półce nie zmienia liczby punktów i nie zmienia rysunku w kolorowance.
 
-Zakup zapisuje się na urządzeniu, zanim ekran pokaże nową zabawkę. Dzięki temu szybkie stuknięcie dwa razy nie kupuje tego samego skarbu podwójnie.
+Wymiana punktów na skarb zapisuje się na urządzeniu, zanim ekran pokaże nową zabawkę. Dzięki temu szybkie stuknięcie dwa razy nie zabiera punktów za ten sam skarb drugi raz.
 
 ## Kolorowanka
 
-Po odkryciu sekretu otwiera się ogród, w którym kontury kupionych zabawek można pomalować. Sześć kolorów, gumka, trzy grubości, cofnięcie kreski i czyszczenie całego obrazu. Przesuwanie i powiększanie włącza się osobnym gestem dłoni, żeby dłoń oparta o ekran nie zamalowała kartki.
+Po odkryciu sekretu otwiera się ogród, w którym kontury zabawek ze sklepiku można pomalować. Sześć kolorów, gumka, trzy grubości, cofnięcie kreski i czyszczenie całego obrazu. Przesuwanie i powiększanie włącza się osobnym gestem dłoni, żeby dłoń oparta o ekran nie zamalowała kartki.
 
-Kolory zapisują się na tym urządzeniu, osobno od punktów. Wyzerowanie postępów nie ściera obrazka. Do tego jest osobne polecenie wyczyszczenia kolorów. Nagrody za gwiazdki nie wchodzą na ten rysunek, bo nie są zakupami.
+Kolory zapisują się na tym urządzeniu, osobno od punktów. Wyzerowanie postępów nie ściera obrazka. Do tego jest osobne polecenie wyczyszczenia kolorów. Nagrody za gwiazdki nie wchodzą na ten rysunek, bo nie pochodzą ze sklepiku za punkty.
 
 Kadr poniżej jest prawdziwym ekranem w trakcie malowania, nie gotową ilustracją. Widać na nim narzędzia: kolor, grubość i dłoń do przesuwania kartki.
 

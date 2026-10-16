@@ -1,6 +1,8 @@
 # Galeria
 
-Wszystkie kadry poniżej to prawdziwe ekrany Kalinkapp, zrobione 14 października 2026 na tablecie. Jedenaście nadaje się od razu jako ilustracja w sklepie albo na stronie: są spokojne, czytelne i pokazują jedną czynność. Kolorowanka jest inna. To ekran w trakcie rysowania, z dziecięcą kreską, więc zostaje w galerii jako zdjęcie narzędzia, a nie jako plakat.
+Wszystkie kadry poniżej to prawdziwe ekrany Kalinkapp, zapisane 14 października 2026 na tablecie. Są ilustracjami tej witryny: spokojne, czytelne i pokazują jedną czynność. Nie są gotowymi zrzutami do karty w App Store. Pliki mają od 632 do 1095 pikseli szerokości i od 616 do 781 pikseli wysokości. Apple prosi o osobne zrzuty w wymiarach przypisanych do iPhone’a, iPada i Maca. Tych plików w takich wymiarach tu nie ma.
+
+Kolorowanka jest osobnym przypadkiem. To ekran w trakcie rysowania, z dziecięcą kreską, więc zostaje w galerii jako zdjęcie narzędzia, a nie jako ilustracja na witrynę.
 
 ## Pracownia
 

@@ -1,6 +1,8 @@
 # Gallery
 
-Every frame below is a real Kalinkapp screen, taken on 14 October 2026 on a tablet. Eleven of them work at once as a store or a web illustration: they are calm, readable and show one action. The coloring page is different. It is a screen in the middle of drawing, with a child’s mark on it, so it stays in the gallery as a picture of the tool rather than as a poster.
+Every frame below is a real Kalinkapp screen, captured on 14 October 2026 on a tablet. They illustrate this site: they are calm, readable and show one action. They are not finished screenshots for an App Store listing. The files are 632 to 1095 pixels wide and 616 to 781 pixels tall. Apple asks for separate screenshots at the sizes it assigns to iPhone, iPad and Mac. These files are not those sizes.
+
+The coloring page is a separate case. It is a screen in the middle of drawing, with a child’s mark on it, so it stays in the gallery as a picture of the tool rather than as a site illustration.
 
 ## The workshop
 

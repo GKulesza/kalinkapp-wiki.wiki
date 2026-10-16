@@ -1,6 +1,6 @@
 # O aplikacji
 
-**Małe kreski. Wielkie odkrycia.**
+**Małe kreski, wielkie odkrycia.**
 
 Kalinkapp jest aplikacją do ćwiczenia pisania dla dzieci, na iPhone'a, iPada i Maca. Dziecko rysuje palcem albo rysikiem po wzorze: szlaczku, cyfrze albo literze. Aplikacja pokazuje kolejność kresek, ocenia początek, kierunek i kształt, a potem zamienia udane ruchy w punkty. Za punkty w sklepiku czekają zabawki, które można ustawić na własnych półkach.
 

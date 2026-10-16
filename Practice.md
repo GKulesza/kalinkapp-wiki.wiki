@@ -22,7 +22,7 @@ On a pattern, for example lowercase *p*, the child chooses how much help to keep
 
 **From the dot.** Only the start and the numbers of the later strokes remain, without the full shape. This is a memory try. Successful rewards are then about 80% higher. The cost of a missed attempt stays the same: minus 2 points, and the balance never falls below zero.
 
-Under the mode buttons there is a sentence worth saying aloud: watch the pencil first, then try it yourself. **Show the motion** is free. **Again** clears the current attempt. Four color dots change the ink: green, pink, blue and brown.
+Under the mode buttons there is a sentence worth saying aloud: watch the pencil first, then try it yourself. **Show the stroke** is free. **Again** clears the current attempt. Four color dots change the ink: green, pink, blue and brown.
 
 The lines behind the letter are like a notebook. The red line on the left is the margin where a character usually begins.
 

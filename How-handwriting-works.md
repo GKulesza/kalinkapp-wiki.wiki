@@ -6,7 +6,7 @@ This is not a neuroscience lecture, and the app promises nothing about how fast 
 
 ## See the movement first
 
-Before the finger moves, a child can tap **Show the motion**. A pencil travels the pattern the way the child is meant to travel it. The preview is free and does not spend points. The child gets a model to compare with their own attempt, instead of guessing whether a loop goes up or down.
+Before the finger moves, a child can tap **Show the stroke**. A pencil travels the pattern the way the child is meant to travel it. The preview is free and does not spend points. The child gets a model to compare with their own attempt, instead of guessing whether a loop goes up or down.
 
 Numbers on the guide points, and an arrow on the current stroke, do the same thing while the hand is still: an invisible order becomes something you can point at.
 
@@ -29,8 +29,8 @@ Scoring looks at where the stroke begins, which way it goes, the order of the pa
 A parent can set three strictness levels:
 
 - **First steps** leaves more room for a shaky hand.
-- **Steadier** narrows the corridor.
-- **Little master** is for a practiced hand and a stylus.
+- **Growing confidence** narrows the corridor.
+- **Little expert** is for a practiced hand and a stylus.
 
 The level does not change the letter. It changes how close the trace has to stay to the model.
 

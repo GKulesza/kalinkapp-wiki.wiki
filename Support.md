@@ -6,7 +6,7 @@ Kalinkapp is a handwriting practice app for children on iPhone, iPad and Mac. It
 
 Po polsku: ta sama skrzynka i pełna lista pytań są na stronie [Wsparcie](Wsparcie).
 
-The same address is in the app, under the parent settings, in About. The button “Write to us” opens a mail message with a subject and room for a description. The message leaves the device only when the parent sends it. If the device has no mail app, the address can be copied and used from another computer.
+The same address is in the app, under the parent settings, in About. The button “Contact us” does not open mail at once. A parent first passes a gate: a short task for an adult. We do not describe it here. After that, a message opens with a subject and room for a description. The message leaves the device only when the parent sends it. If the device has no mail app, the address can be copied and used from another computer.
 
 It helps to include:
 
@@ -21,13 +21,13 @@ You can write in Polish, English or Spanish.
 ## Common questions
 
 **Points or toys disappeared.**  
-Progress lives only on that device. Deleting the app, clearing its data, or a fresh install without a system backup starts the collection from zero. Changing the language or the letter style does not clear treasures already bought. Resetting progress inside the app clears points, stars, purchases and the star rewards. It does not wipe the coloring. That takes a separate clear-colors action.
+Progress lives only on that device. Deleting the app, clearing its data, or a fresh install without a system backup starts the collection from zero. Changing the language or the letter style does not clear treasures already taken from the shop. Resetting progress inside the app clears points, stars, shop treasures and the star rewards. It does not wipe the coloring. That takes a separate clear-colors action.
 
 **A new phone has no collection.**  
 There is no account, so there is nothing to download. Progress moves only when the system itself copies the app’s data.
 
 **Almost nothing counts as a success.**  
-In the parent settings, step down from “Little master” to “Steadier” or “First steps”. Also check that the arrow and the stroke number go the same way as the finger. “Show the motion” costs nothing.
+In the parent settings, step down from “Little expert” to “Growing confidence” or “First steps”. Also check that the arrow and the stroke number go the same way as the finger. “Show the stroke” costs nothing.
 
 **Where do points come from?**  
 A successful stroke usually gives 8–12 points, and finishing a pattern adds a bonus of 5, 6 or 9, depending on the mode. A missed attempt is −2, and the balance never goes below zero. With dots, successful rewards are about 10% higher. From the starting dot they are about 80% higher.
@@ -50,4 +50,4 @@ No. The shop accepts only points earned by writing. There are no ads and no in-a
 **Do you collect a child’s data?**  
 We do not ask for a name, an email or an account. Details: [Privacy](Privacy).
 
-[Contact](Contact) · [For parents](For-parents) · [Po polsku](Wsparcie)
+[Contact](Contact) · [For parents](For-parents) · [Po polsku](Wsparcie) · [Español](Ayuda)

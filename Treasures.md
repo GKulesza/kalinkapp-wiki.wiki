@@ -4,7 +4,7 @@ The shop is named like a place that sells things. It does not. It takes no money
 
 ![The shop: a carrot, a radish, broccoli and a pumpkin](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/shop-treasures.png)
 
-The note above the shelf says it plainly: you pay here only with points earned while writing. If there are not enough points, the button shows how many are still missing and sends the child back to practice.
+The note above the shelf says it plainly: only points earned while writing are spent here. They are not money. If there are not enough points, the button shows how many are still missing and sends the child back to practice.
 
 ## What can stand on a shelf
 
@@ -18,15 +18,15 @@ Separately, and without points, two rewards wait on the stars. The counter by th
 
 ## The shelves belong to the child
 
-There are 60 places, laid out on fifteen little shelves. A bought treasure lands in the first free spot. After that it can be moved or swapped with another. The order on the shelf does not change the price and does not move the drawing in the coloring garden.
+There are 60 places, laid out on fifteen little shelves. A treasure from the shop lands in the first free spot. After that it can be moved or swapped with another. The order on the shelf does not change the point cost and does not move the drawing in the coloring garden.
 
-A purchase is saved on the device before the screen shows the new toy. A quick double tap therefore does not buy the same treasure twice.
+Exchanging points for a treasure is saved on the device before the screen shows the new toy. A quick double tap therefore does not spend points on the same treasure twice.
 
 ## The coloring garden
 
-After the secret is found, a garden opens where the outlines of bought toys can be painted. Six colors, an eraser, three thicknesses, undo and a way to clear the whole picture. Panning and zooming use a separate hand control, so a palm resting on the screen does not paint the page.
+After the secret is found, a garden opens where the outlines of toys from the shop can be painted. Six colors, an eraser, three thicknesses, undo and a way to clear the whole picture. Panning and zooming use a separate hand control, so a palm resting on the screen does not paint the page.
 
-Colors are saved on this device, apart from the points. Resetting progress does not wipe the picture. That takes a separate clear-colors action. Star rewards do not appear in the drawing, because they are not purchases.
+Colors are saved on this device, apart from the points. Resetting progress does not wipe the picture. That takes a separate clear-colors action. Star rewards do not appear in the drawing, because they do not come from the point shop.
 
 The frame below is a real screen in the middle of painting, not a finished illustration. It shows the tools: color, thickness and the hand used to move the page.
 

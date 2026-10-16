@@ -1,8 +1,8 @@
 # About
 
-**Small strokes. Big discoveries.**
+**Small strokes, big discoveries.**
 
-Kalinkapp is a handwriting app for children, on iPhone, iPad and Mac. A child draws with a finger or a stylus over a pattern: a simple stroke, a digit or a letter. The app shows the order of the strokes, looks at the start, the direction and the shape, and turns a successful movement into points. Those points buy toys in a little shop, and the toys can be arranged on the child’s own shelves.
+Kalinkapp is a handwriting app for children, on iPhone, iPad and Mac. A child draws with a finger or a stylus over a pattern: a simple stroke, a digit or a letter. The app shows the order of the strokes, looks at the start, the direction and the shape, and turns a successful movement into points. Those points are exchanged for toys in a little shop, and the toys can be arranged on the child’s own shelves.
 
 There is no account, no advertising and nothing to pay. Practice, printable sheets and the motion hint stay free.
 
@@ -18,9 +18,9 @@ There are three kinds of hint: trace the gray shape, follow the dots, or start f
 
 ## A small reward for a real movement
 
-Points are not money. They are a visible trace of effort. A missed attempt costs two points, the balance never falls below zero, and the “Show the motion” hint is free. Stars sit beside the points: zero to three for the best result on each pattern. More than half of the possible stars unlocks a moon, and a complete set unlocks a plush star. Both of those treasures are free.
+Points are not money. They are a visible trace of effort. A missed attempt costs two points, the balance never falls below zero, and the “Show the stroke” hint is free. Stars sit beside the points: zero to three for the best result on each pattern. More than half of the possible stars unlocks a moon, and a complete set unlocks a plush star. Both of those treasures are free.
 
-The shop has 52 treasures bought with points, including 20 grand ones, from a telescope at 400 points to a dream tree at 12,000. There are fifteen shelves, 60 places in all, and the child can rearrange the toys. More: [Treasures](Treasures).
+The shop has 52 treasures exchanged for points, including 20 grand ones, from a telescope at 400 points to a dream tree at 12,000. There are fifteen shelves, 60 places in all, and the child can rearrange the toys. More: [Treasures](Treasures).
 
 ## Paper still matters
 

@@ -1,6 +1,6 @@
 **Kalinkapp**
 
-Małe kreski. Wielkie odkrycia.
+Małe kreski, wielkie odkrycia.
 
 ### Polski
 
@@ -29,5 +29,10 @@ Małe kreski. Wielkie odkrycia.
 - [Support](Support)
 - [Contact](Contact)
 - [Privacy](Privacy)
+
+### Español
+
+- [Ayuda](Ayuda)
+- [Privacidad](Privacidad)
 
 [etaosin@gmail.com](mailto:etaosin@gmail.com)

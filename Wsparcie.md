@@ -4,7 +4,7 @@ Kalinkapp jest aplikacją do ćwiczenia pisania dla dzieci. Działa na iPhonie, 
 
 **Napisz:** [etaosin@gmail.com](mailto:etaosin@gmail.com)
 
-W aplikacji ten sam adres jest pod ustawieniami rodzica, w About. Przycisk „Napisz do nas” otwiera pocztę z gotowym tematem i miejscem na opis. Wiadomość wychodzi dopiero wtedy, gdy rodzic sam ją wyśle. Jeśli na urządzeniu nie ma poczty, adres można skopiować i napisać z innego komputera.
+W aplikacji ten sam adres jest pod ustawieniami rodzica, w About. Przycisk „Napisz do nas” nie otwiera poczty od razu. Najpierw rodzic przechodzi bramkę: krótkie zadanie dla dorosłego. Nie opisujemy go tutaj. Po przejściu otwiera się wiadomość z gotowym tematem i miejscem na opis. List wychodzi dopiero wtedy, gdy rodzic sam go wyśle. Jeśli na urządzeniu nie ma poczty, adres można skopiować i napisać z innego komputera.
 
 W treści warto podać:
 
@@ -19,7 +19,7 @@ Można pisać po polsku, angielsku albo hiszpańsku.
 ## Częste pytania
 
 **Zniknęły punkty albo zabawki.**  
-Postępy są tylko na tym urządzeniu. Usunięcie aplikacji, wyczyszczenie jej danych albo świeża instalacja bez kopii systemu zaczyna kolekcję od zera. Zmiana języka albo stylu liter nie kasuje kupionych skarbów. Wyzerowanie postępów w aplikacji kasuje punkty, gwiazdki, zakupy i nagrody za gwiazdki. Kolorowanki nie ściera. Do tego jest osobne czyszczenie kolorów.
+Postępy są tylko na tym urządzeniu. Usunięcie aplikacji, wyczyszczenie jej danych albo świeża instalacja bez kopii systemu zaczyna kolekcję od zera. Zmiana języka albo stylu liter nie kasuje skarbów już wziętych ze sklepiku. Wyzerowanie postępów w aplikacji kasuje punkty, gwiazdki, skarby ze sklepiku i nagrody za gwiazdki. Kolorowanki nie ściera. Do tego jest osobne czyszczenie kolorów.
 
 **Nowy telefon nie ma kolekcji.**  
 Nie ma konta, więc nie ma z czego pobrać zapisu. Przeniesie się tylko wtedy, gdy system sam skopiuje dane aplikacji.
@@ -48,4 +48,4 @@ Nie. Sklepik przyjmuje wyłącznie punkty z pisania. Nie ma reklam i nie ma pła
 **Czy zbieracie dane dziecka?**  
 Nie prosimy o imię, maila ani konta. Szczegóły: [Prywatność](Prywatnosc).
 
-[Kontakt](Kontakt) · [Dla rodzica](Dla-rodzica) · [English](Support)
+[Kontakt](Kontakt) · [Dla rodzica](Dla-rodzica) · [English](Support) · [Español](Ayuda)
