@@ -20,6 +20,8 @@ Osobno, bez punktów, czekają dwie nagrody za gwiazdki. Licznik przy półkach 
 
 Miejsc jest 60, ułożonych na piętnastu półeczkach. Skarb ze sklepiku ląduje na pierwszym wolnym miejscu. Potem można go przesunąć albo zamienić z innym. Kolejność na półce nie zmienia liczby punktów i nie zmienia rysunku w kolorowance.
 
+![Półki na Macu, z ludzikiem i rzodkiewką](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/mac-shelves.png)
+
 Wymiana punktów na skarb zapisuje się na urządzeniu, zanim ekran pokaże nową zabawkę. Dzięki temu szybkie stuknięcie dwa razy nie zabiera punktów za ten sam skarb drugi raz.
 
 ## Kolorowanka

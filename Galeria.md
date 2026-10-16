@@ -1,6 +1,6 @@
 # Galeria
 
-Wszystkie kadry poniżej to prawdziwe ekrany Kalinkapp, zapisane 14 października 2026 na tablecie. Są ilustracjami tej witryny: spokojne, czytelne i pokazują jedną czynność. Nie są gotowymi zrzutami do karty w App Store. Pliki mają od 632 do 1095 pikseli szerokości i od 616 do 781 pikseli wysokości. Apple prosi o osobne zrzuty w wymiarach przypisanych do iPhone’a, iPada i Maca. Tych plików w takich wymiarach tu nie ma.
+Kadry w pierwszych częściach to prawdziwe ekrany Kalinkapp, zapisane 14 października 2026 na tablecie. Są ilustracjami tej witryny: spokojne, czytelne i pokazują jedną czynność. Nie są gotowymi zrzutami do karty w App Store. Te pliki mają od 632 do 1095 pikseli szerokości i od 616 do 781 pikseli wysokości. Osobna część na końcu pokazuje ten sam program 16 października na iPhonie, iPadzie i Macu. To nadal ilustracje witryny, nie oprawione plansze sklepu.
 
 Kolorowanka jest osobnym przypadkiem. To ekran w trakcie rysowania, z dziecięcą kreską, więc zostaje w galerii jako zdjęcie narzędzia, a nie jako ilustracja na witrynę.
 
@@ -27,6 +27,10 @@ Po kropkach: ta sama litera, już bez szarego wypełnienia.
 ![Mała litera w od kropki startowej](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/trace-start.png)
 
 Od kropki: litera *w* została tylko jako numery 1–5. Najtrudniejszy z trzech trybów.
+
+![Cyfra 10 od jednej kropki, na iPadzie](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/ipad-start-dot.png)
+
+Ten sam tryb na cyfrze 10. Zostaje numer, strzałka i puste linie. Kadr z iPada, 16 października.
 
 ## Po ćwiczeniu
 
@@ -63,5 +67,29 @@ Ekran rodzica. Przydatny przy instrukcji, mniej jako zdjęcie reklamowe.
 ![Kolorowanka skarbów w trakcie malowania](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/coloring.png)
 
 Kolorowanka. Widać kolory, grubość kreski i gest dłoni do przesuwania. Czerwony rysunek jest przykładem użycia, nie gotową ilustracją do plakatu.
+
+## Telefon i Mac
+
+Kadry z 16 października. Pokazują układ na wąskim ekranie i okno na Macu. Nie mają ramek ani haseł dokładanych do karty w sklepie.
+
+![Pracownia na iPhonie, po polsku](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/iphone-studio.png)
+
+Start na telefonie: hasło dnia, pusta porcja i cyfry 0–4.
+
+![Małe litery na iPhonie](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/iphone-letters.png)
+
+Siatka liter na telefonie, od *a* do *l*.
+
+![Język w ustawieniach na iPhonie](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/iphone-parent.png)
+
+Ekran rodzica na telefonie. Globus i trzy flagi przełączają język. W tym kadrze flagi są czytelne.
+
+![Cyfra 3 po kropkach, w oknie Maca](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/mac-dots.png)
+
+To samo ćwiczenie w oknie na Macu: kropki, kolory kredki i przycisk pokazania ruchu.
+
+![Półki na Macu: kasztanowy ludzik i rzodkiewka](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/mac-shelves.png)
+
+Dwie zabawki już stoją na półkach. Reszta miejsc czeka. Napisy w tym oknie są po angielsku.
 
 [O aplikacji](O-aplikacji) · [English gallery](Gallery)

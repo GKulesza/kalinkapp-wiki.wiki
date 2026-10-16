@@ -20,6 +20,8 @@ Separately, and without points, two rewards wait on the stars. The counter by th
 
 There are 60 places, laid out on fifteen little shelves. A treasure from the shop lands in the first free spot. After that it can be moved or swapped with another. The order on the shelf does not change the point cost and does not move the drawing in the coloring garden.
 
+![Shelves on Mac, with a chestnut figure and a radish](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/mac-shelves.png)
+
 Exchanging points for a treasure is saved on the device before the screen shows the new toy. A quick double tap therefore does not spend points on the same treasure twice.
 
 ## The coloring garden

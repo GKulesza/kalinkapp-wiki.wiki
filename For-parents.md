@@ -8,6 +8,8 @@ Settings sit behind the icon in the top corner of the workshop. The line above t
 
 The Polish, British and Spanish flags switch the words and the set of patterns. The globe returns to the language of the phone. Polish has 89 patterns; English and Spanish have 71. Stars are counted in the active language and letter style. Changing the language does not clear toys already taken from the shop.
 
+![The globe and the flags on iPhone](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/iphone-parent.png)
+
 ## Letter shapes
 
 **Cursive letters** are the default, the patterns from the template sheets. **Technical letters** are an earlier, simpler set. Switching changes the exercises. It does not clear the shelves.

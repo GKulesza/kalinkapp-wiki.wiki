@@ -8,6 +8,8 @@ Ustawienia są schowane pod ikoną w prawym górnym rogu pracowni. Napis nad nim
 
 Flaga polska, brytyjska i hiszpańska przełączają teksty oraz zestaw wzorów. Globus wraca do języka telefonu. Po polsku jest 89 wzorów, po angielsku i hiszpańsku 71. Gwiazdki liczą się w aktywnym języku i stylu. Zmiana języka nie kasuje zabawek już wziętych ze sklepiku.
 
+![Globus i flagi na iPhonie](https://raw.githubusercontent.com/wiki/GKulesza/kalinkapp-wiki/images/iphone-parent.png)
+
 ## Kształt liter
 
 **Litery pisane** są domyślne. To wzory z kart w katalogu szablonów. **Litery techniczne** są wcześniejszym, prostszym zestawem. Przełączenie zmienia ćwiczenia, nie kasuje półek.
